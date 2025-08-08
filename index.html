@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Opportunities for Kenyans</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Opportunities for Kenyans</h1>
+  </header>
+
+  <main>
+    <section id="global-jobs">
+      <h2>Global Remote Jobs</h2>
+      <select id="job-filter">
+        <option value="all">All</option>
+        <option value="engineering">Engineering</option>
+        <option value="it">Computer/IT</option>
+        <option value="medicine">Medicine</option>
+      </select>
+      <ul id="job-list"></ul>
+    </section>
+
+    <section id="kenya-jobs">
+      <a href="kenya.html"><button>Click here to view opportunities for Kenyans</button></a>
+    </section>
+  </main>
+
+  <footer>
+    <form action="send_email.php" method="POST" id="feedback-form">
+      <h3>Send Feedback</h3>
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+
+    <div class="telegram-contact">
+      <a href="https://t.me/symoprof" target="_blank" class="contact-button">Contact Me</a>
+    </div>
+
+    <marquee behavior="scroll" direction="left">
+      To the youth of Kenya: Embrace peace, pursue opportunities, and build a brighter tomorrow.
+    </marquee>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
